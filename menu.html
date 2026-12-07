@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sani Café food menu: starters, main courses and pizzas, with veg and non-veg options.">
+  <title>Food Menu | Sani Café (Demo)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <a class="logo" href="index.html">Sani Café</a>
+    <div class="links">
+      <a href="index.html">Home</a>
+      <a class="active" href="menu.html">Food</a>
+      <a href="drinks.html">Drinks</a>
+      <a href="specials.html">Specials</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <div class="page-title">
+    <h1>Food Menu</h1>
+    <p>Starters, main courses and pizzas</p>
+  </div>
+
+  <section>
+    <div class="filter">
+      <button class="active" data-filter="all">All</button>
+      <button data-filter="veg">Veg only</button>
+      <button data-filter="nonveg">Non-veg only</button>
+    </div>
+    <p><span class="dot veg"></span>Vegetarian &nbsp;&nbsp; <span class="dot nonveg"></span>Non-vegetarian</p>
+  </section>
+
+  <!-- ===== STARTERS ===== -->
+  <section id="starters">
+    <h2>Starters</h2>
+    <p class="sub">Small plates to share.</p>
+    <div class="grid">
+      <div class="card" data-type="veg">
+        <h3>Veg Starters</h3>
+        <ul class="menu-list">
+          <li><span><span class="dot veg"></span>Veg momo (steamed)</span><span class="price">Rs 180</span></li>
+          <li><span><span class="dot veg"></span>French fries</span><span class="price">Rs 200</span></li>
+          <li><span><span class="dot veg"></span>Spring rolls</span><span class="price">Rs 220</span></li>
+          <li><span><span class="dot veg"></span>Garlic bread with cheese</span><span class="price">Rs 250</span></li>
+          <li><span><span class="dot veg"></span>Paneer chilli</span><span class="price">Rs 320</span></li>
+        </ul>
+      </div>
+      <div class="card" data-type="nonveg">
+        <h3>Non-Veg Starters</h3>
+        <ul class="menu-list">
+          <li><span><span class="dot nonveg"></span>Buff momo (steamed)</span><span class="price">Rs 220</span></li>
+          <li><span><span class="dot nonveg"></span>Chicken momo (steamed)</span><span class="price">Rs 260</span></li>
+          <li><span><span class="dot nonveg"></span>Chicken wings</span><span class="price">Rs 360</span></li>
+          <li><span><span class="dot nonveg"></span>Chilli chicken</span><span class="price">Rs 380</span></li>
+          <li><span><span class="dot nonveg"></span>Fish fingers</span><span class="price">Rs 400</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MAIN COURSE ===== -->
+  <section id="main-course">
+    <h2>Main Course</h2>
+    <p class="sub">Filling plates for a proper meal.</p>
+    <div class="grid">
+      <div class="card" data-type="veg">
+        <h3>Veg Main Course</h3>
+        <ul class="menu-list">
+          <li><span><span class="dot veg"></span>Veg chowmein</span><span class="price">Rs 200</span></li>
+          <li><span><span class="dot veg"></span>Veg fried rice</span><span class="price">Rs 220</span></li>
+          <li><span><span class="dot veg"></span>Veg thukpa</span><span class="price">Rs 280</span></li>
+          <li><span><span class="dot veg"></span>Veg dal bhat set</span><span class="price">Rs 350</span></li>
+          <li><span><span class="dot veg"></span>Paneer butter masala with rice</span><span class="price">Rs 400</span></li>
+        </ul>
+      </div>
+      <div class="card" data-type="nonveg">
+        <h3>Non-Veg Main Course</h3>
+        <ul class="menu-list">
+          <li><span><span class="dot nonveg"></span>Egg fried rice</span><span class="price">Rs 260</span></li>
+          <li><span><span class="dot nonveg"></span>Chicken chowmein</span><span class="price">Rs 280</span></li>
+          <li><span><span class="dot nonveg"></span>Chicken thukpa</span><span class="price">Rs 330</span></li>
+          <li><span><span class="dot nonveg"></span>Chicken curry with rice</span><span class="price">Rs 420</span></li>
+          <li><span><span class="dot nonveg"></span>Butter chicken with naan</span><span class="price">Rs 480</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PIZZAS ===== -->
+  <section id="pizzas">
+    <h2>Pizzas</h2>
+    <p class="sub">9-inch pizzas, baked to order.</p>
+    <div class="grid">
+      <div class="card" data-type="veg">
+        <h3>Veg Pizzas</h3>
+        <ul class="menu-list">
+          <li><span><span class="dot veg"></span>Margherita</span><span class="price">Rs 450</span></li>
+          <li><span><span class="dot veg"></span>Veggie supreme</span><span class="price">Rs 550</span></li>
+          <li><span><span class="dot veg"></span>Paneer tikka pizza</span><span class="price">Rs 580</span></li>
+        </ul>
+      </div>
+      <div class="card" data-type="nonveg">
+        <h3>Non-Veg Pizzas</h3>
+        <ul class="menu-list">
+          <li><span><span class="dot nonveg"></span>Buff pepperoni</span><span class="price">Rs 600</span></li>
+          <li><span><span class="dot nonveg"></span>Chicken tikka pizza</span><span class="price">Rs 620</span></li>
+          <li><span><span class="dot nonveg"></span>BBQ chicken pizza</span><span class="price">Rs 650</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="note">Prices are illustrative. Tell us about allergies before you order.</div>
+  </section>
+
+  <footer>
+    Basundhara, Kathmandu · 9800000000 · hello@sanicafe.example<br>
+    Demo website for an imaginary café. Prices and contact details are illustrative.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
